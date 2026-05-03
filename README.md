@@ -4,6 +4,15 @@ This project implements a simple Arithmetic Logic Unit (ALU) in SystemVerilog, d
 
 The design is based on a modular architecture that includes multiplexers, arithmetic operations, bit manipulation logic, and a ROM-based instruction control system.
 
+## Supported Instructions
+
+The ROM module contains 4 instruction locations (8-bit each), storing the following instruction codes:
+
+Address 0: out = reverse(B)  
+Address 1: out = A - B  
+Address 2: out = A << 2  
+Address 3: out = 14
+
 ## Architecture
 
 The system is composed of the following modules:
